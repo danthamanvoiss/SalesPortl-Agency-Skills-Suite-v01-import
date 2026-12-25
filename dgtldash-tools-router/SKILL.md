@@ -1,6 +1,6 @@
 ---
 name: dgtldash-tools-router
-description: Entry point for work inside our own software (SalesPortl, HiScore, PlusOne, Backpack): picks the product skill, runs the preflight, and keeps reads before writes.
+description: Entry point for any task done inside our own software (SalesPortl, HiScore, PlusOne, Backpack) through its connected tools; picks the product skill, runs the preflight, and keeps reads before writes.
 version: 0.1.0
 tags: [core, routing, tools-and-products, dgtldash, salesportl, hiscore, plusone, backpack]
 ---
