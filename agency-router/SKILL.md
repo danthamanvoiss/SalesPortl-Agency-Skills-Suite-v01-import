@@ -1,7 +1,7 @@
 ---
 name: agency-router
 description: Top-level agency-skills-router that resolves context first, then routes to the smallest reliable skill set.
-version: 1.0.1
+version: 1.1.0
 tags: [core, routing, safety, token-efficiency, v1]
 ---
 
@@ -27,7 +27,7 @@ Act as the top-level `agency-skills-router` entrypoint while keeping the compati
 
 ## Workflow
 1. Resolve context first with `context-loader` so the route starts from harness-native context, root defaults, or the most specific client folder available.
-2. Classify the task into the smallest relevant family: prospecting and lead generation, sales, marketing, seo-geo, client success, partners, AI creative, website creation, video creation, graphic design, print design, or a simple direct core skill.
+2. Classify the task into the smallest relevant family: prospecting and lead generation, sales, marketing, seo-geo, client success, partners, AI creative, website creation, video creation, graphic design, print design, account build (spinning up a SalesPortl sub-account or niche sandbox), or a simple direct core skill.
 3. If the request is ambiguous, missing critical inputs, or mixes multiple families unclearly, ask the minimum clarifying question before selecting downstream skills.
 4. If reusable brand/client context is missing or unclear, route to `brand-client-context-onboarding`. If context exists but needs a reusable working brief, pair or precede with `brand-context-brief-builder`.
 5. Route to exactly one category sub-router when category-specific clarification is still needed:
@@ -43,6 +43,7 @@ Act as the top-level `agency-skills-router` entrypoint while keeping the compati
    - `video-creation-router`
    - `graphic-design-router`
    - `print-design-router`
+   - `account-build-router` (building a new SalesPortl sub-account from scratch: a niche template sandbox for a snapshot, or a client account)
 6. If the exact requested skill is unavailable to the current subagent/harness, do one of two things only:
    - ask for clarification when the intent is still unclear, or
    - choose the closest relevant available skill that can perform the same stage of work without overreaching.
@@ -74,4 +75,4 @@ Act as the top-level `agency-skills-router` entrypoint while keeping the compati
 - No unapproved claims included.
 
 ## Related skills
-context-loader, dgtldash-tools-router, brand-client-context-onboarding, brand-context-brief-builder, sales-router, marketing-router, seo-geo-router, client-success-router, partners-router, ai-creative-router, website-creation-router, video-creation-router, graphic-design-router, print-design-router, skill-selection-guide, routing-confidence-check
+context-loader, dgtldash-tools-router, brand-client-context-onboarding, brand-context-brief-builder, sales-router, marketing-router, seo-geo-router, client-success-router, partners-router, ai-creative-router, website-creation-router, video-creation-router, graphic-design-router, print-design-router, account-build-router, skill-selection-guide, routing-confidence-check
