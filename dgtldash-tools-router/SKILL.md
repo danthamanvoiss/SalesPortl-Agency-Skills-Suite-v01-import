@@ -1,15 +1,15 @@
 ---
 name: dgtldash-tools-router
-description: Entry point for any task done inside our own software (SalesPortl, HiScore, PlusOne, ToolBox) through its connected tools; picks the product skill, runs the preflight, and keeps reads before writes.
+description: Entry point for work inside our own software (SalesPortl, HiScore, PlusOne, Backpack): picks the product skill, runs the preflight, and keeps reads before writes.
 version: 0.1.0
-tags: [core, routing, tools-and-products, dgtldash, salesportl, hiscore, plusone, toolbox]
+tags: [core, routing, tools-and-products, dgtldash, salesportl, hiscore, plusone, backpack]
 ---
 
 ## Purpose
 Route work that has to happen inside one of our products to the one product skill that knows its tools. Each product skill carries a tool-call reference, so the agent calls real tool names instead of guessing, and reaches for the product's own context tool before it builds anything.
 
 ## Use when
-- The user asks to do something in SalesPortl, HiScore, PlusOne, or ToolBox ("build a workflow", "set up a loyalty card", "launch a LinkedIn campaign", "turn this API into an MCP server").
+- The user asks to do something in SalesPortl, HiScore, PlusOne, or Backpack ("build a workflow", "set up a loyalty card", "launch a LinkedIn campaign", "turn this API into an MCP server").
 - A workflow skill (sales, marketing, prospecting, client success) reaches the step where the work must be done in a product.
 - Work spans two products, such as a lead synced from PlusOne to SalesPortl, or a HiScore loyalty member followed up from SalesPortl.
 
@@ -31,7 +31,7 @@ Route work that has to happen inside one of our products to the one product skil
    - CRM, pipelines, messaging, workflows, AI agents, sites, funnels, forms, bookings, ads, communities, SaaS plans, sub-accounts: `salesportl-mcp-operator`
    - Loyalty and membership cards, stamps and points, pushes, promotions, games, loyalty workflows: `hiscore-loyalty-operator`
    - LinkedIn and email outreach campaigns, sequences, unified inbox, reply agents: `plusone-outreach-operator`
-   - Turning an API into an MCP server, branded servers per client, the MCP gateway: `toolbox-mcp-builder`
+   - Turning an API into an MCP server, branded servers per client, the MCP gateway: `backpack-mcp-builder`
 3. For lead sourcing and prospect lists, send the task to `prospecting-router` when it is installed (SalesPortl Agency Skills Suite); it calls these skills when product work starts.
 4. Hand off with the account, the authority level, and the outcome. One product skill at a time unless the task is a sync.
 
@@ -50,4 +50,4 @@ Route work that has to happen inside one of our products to the one product skil
 - Every action that reaches people or money has a recorded approval.
 
 ## Related skills
-dgtldash-capability-check, dgtldash-product-access-setup, salesportl-mcp-operator, hiscore-loyalty-operator, plusone-outreach-operator, toolbox-mcp-builder, prospecting-router, agency-router
+dgtldash-capability-check, dgtldash-product-access-setup, salesportl-mcp-operator, hiscore-loyalty-operator, plusone-outreach-operator, backpack-mcp-builder, prospecting-router, agency-router
