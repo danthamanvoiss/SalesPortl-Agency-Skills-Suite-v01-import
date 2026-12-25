@@ -45,7 +45,6 @@ Pull a targeted company list (name, domain, industry, location, LinkedIn page, s
 ## What testing showed (2026-12-15)
 - Login and dashboard navigation confirmed; the enrichment-suite path to the explorer is stable to reach from "All software".
 - The enrichment-suite pages re-render continuously; element references can go stale between browser actions. Snapshot and act in one atomic batch, and stop after one failed retry rather than looping.
-- A "View all tutorials" popup can overlay the form area and swallow clicks until dismissed; close it before working the form.
 
 ## Output format
 ```

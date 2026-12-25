@@ -35,8 +35,7 @@ Guide safe, efficient use of Prospect (the outreach and enrichment product) for 
 - Lists ("My lists") are where saved leads compile. Each list shows Prospects / Emails / Phones / Websites counts and supports view-as-table, CSV download, and transfer to campaigns. A Default list accumulates everything unless a named list is selected at save time; prefer named lists per niche and city so exports come out pre-segmented.
 
 ## Browser-use notes (2026-12-15)
-- The enrichment-suite search pages re-render continuously; element references go stale between browser actions. Snapshot and act in one atomic batch; if a reference misses once, re-snapshot and retry once, then stop and report instead of retry-looping. A wrong click on a shifting page can navigate away from the form.
-- A "View all tutorials" popup can overlay the form area and swallow clicks until dismissed; close it before working the form.
+- The enrichment-suite search pages re-render continuously; element references go stale between browser actions. Snapshot and act in one atomic batch; if a reference misses once, re-snapshot and retry once, then stop and report instead of retry-looping. This matters more than speed: a wrong click on a shifting page can navigate away from the form.
 - Downloads land in the browser's download folder with no prompt; if a file cannot be found on disk, the signed download URL is recoverable from browser history.
 
 ## What testing showed (2026-10-22)
