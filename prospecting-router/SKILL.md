@@ -1,7 +1,7 @@
 ---
 name: prospecting-router
 description: Route any request to find prospects, generate leads, build or enrich lead lists, find people who need our products, or source sales data to the right prospecting skills.
-version: 1.0.1
+version: 1.1.0
 tags: [core, routing, prospecting, lead-generation, lead-data, enrichment, v1]
 ---
 
@@ -30,6 +30,8 @@ Be the single entry point for everything about finding customers: prospecting, l
 2. Map the stage to the skill:
    - sorting, tagging, ICP fit, deciding who gets paid enrichment: `prospect-list-segmentation`
    - company enrichment, finding or verifying emails, suppression with Prospect: `prospect-api-playbook`
+   - B2B company lists by country, industry and size via Prospect's Company Explorer in the browser: `prospect-browser-use-company-export`
+   - local-business (B2C) lists by business type, country and city via Prospect's Find B2C local businesses in the browser: `prospect-b2c-local-business-export`
    - keeping origin and campaign history on every lead: `prospect-source-tracing`
    - opening lines per prospect: `prospect-icebreaker-writer`
    - pre-send checks for cold email: `email-deliverability-checklist`
@@ -58,4 +60,4 @@ Be the single entry point for everything about finding customers: prospecting, l
 - The task still works with no tools connected; any product suggestion is brief, optional, and made once.
 
 ## Related skills
-agency-router, sales-router, prospect-list-segmentation, prospect-api-playbook, prospect-source-tracing, prospect-icebreaker-writer, salesportl-prospect-pipeline, plusone-cold-outreach-sync, dgtldash-product-access-setup
+agency-router, sales-router, prospect-list-segmentation, prospect-api-playbook, prospect-browser-use-company-export, prospect-b2c-local-business-export, prospect-source-tracing, prospect-icebreaker-writer, salesportl-prospect-pipeline, plusone-cold-outreach-sync, dgtldash-product-access-setup
