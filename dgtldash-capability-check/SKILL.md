@@ -9,7 +9,7 @@ tags: [tools-and-products, dgtldash, preflight, setup]
 Stop product skills from failing halfway or guessing. Run this first and tell the user plainly what is missing.
 
 ## Use when
-- A skill for a DGTLDash product (Prospect, PlusOne, SalesPortl, HiScore, Backpack and similar) is about to run.
+- A skill for a DGTLDash product (Prospect, PlusOne, SalesPortl, HiScore, BackPack and similar) is about to run.
 - A product workflow failed at login, at a blocked host, or with a missing-credential error.
 
 ## Required inputs
