@@ -86,4 +86,4 @@ For HTTP integrations (outside the MCP), read the endpoint with `get_api_referen
 - No message, publish, purchase, or delete ran without recorded approval.
 
 ## Related skills
-dgtldash-tools-router, dgtldash-capability-check, salesportl-prospect-pipeline, plusone-outreach-operator, hiscore-loyalty-operator, crm-workflow-blueprint, toolbox-mcp-builder
+dgtldash-tools-router, dgtldash-capability-check, salesportl-prospect-pipeline, plusone-outreach-operator, hiscore-loyalty-operator, crm-workflow-blueprint, backpack-mcp-builder
