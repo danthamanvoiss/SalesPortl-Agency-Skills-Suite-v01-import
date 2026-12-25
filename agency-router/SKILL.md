@@ -32,7 +32,7 @@ Act as the top-level `agency-skills-router` entrypoint while keeping the compati
 4. If reusable brand/client context is missing or unclear, route to `brand-client-context-onboarding`. If context exists but needs a reusable working brief, pair or precede with `brand-context-brief-builder`.
 5. Route to exactly one category sub-router when category-specific clarification is still needed:
    - `prospecting-router` (finding people or companies who need our products: lead generation, prospecting, enrichment, lead data)
-   - `dgtldash-tools-router` (doing the work inside our own software: SalesPortl, HiScore, PlusOne, Backpack)
+   - `dgtldash-tools-router` (doing the work inside our own software: SalesPortl, HiScore, PlusOne, BackPack)
    - `sales-router`
    - `marketing-router`
    - `seo-geo-router`

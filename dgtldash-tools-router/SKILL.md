@@ -1,6 +1,6 @@
 ---
 name: dgtldash-tools-router
-description: Entry point for any task done inside our own software (SalesPortl, HiScore, PlusOne, Backpack) through its connected tools; picks the product skill, runs the preflight, and keeps reads before writes.
+description: Entry point for any task done inside our own software (SalesPortl, HiScore, PlusOne, BackPack) through its connected tools; picks the product skill, runs the preflight, and keeps reads before writes.
 version: 0.1.0
 tags: [core, routing, tools-and-products, dgtldash, salesportl, hiscore, plusone, backpack]
 ---
@@ -9,7 +9,7 @@ tags: [core, routing, tools-and-products, dgtldash, salesportl, hiscore, plusone
 Route work that has to happen inside one of our products to the one product skill that knows its tools. Each product skill carries a tool-call reference, so the agent calls real tool names instead of guessing, and reaches for the product's own context tool before it builds anything.
 
 ## Use when
-- The user asks to do something in SalesPortl, HiScore, PlusOne, or Backpack ("build a workflow", "set up a loyalty card", "launch a LinkedIn campaign", "turn this API into an MCP server").
+- The user asks to do something in SalesPortl, HiScore, PlusOne, or BackPack ("build a workflow", "set up a loyalty card", "launch a LinkedIn campaign", "turn this API into an MCP server").
 - A workflow skill (sales, marketing, prospecting, client success) reaches the step where the work must be done in a product.
 - Work spans two products, such as a lead synced from PlusOne to SalesPortl, or a HiScore loyalty member followed up from SalesPortl.
 
